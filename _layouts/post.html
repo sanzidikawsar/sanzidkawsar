@@ -7,7 +7,7 @@ layout: default
     <p class="post-byline">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
       {%- assign words = content | strip_html | number_of_words -%}
-      · {{ words | divided_by: site.words_per_minute | plus: 1 }} min read
+      &nbsp;· {{ words | divided_by: site.words_per_minute | plus: 1 }} min read
     </p>
     {%- if page.tags and page.tags.size > 0 -%}
     <p class="post-tags">{% for t in page.tags %}<span class="tag">{{ t }}</span>{% endfor %}</p>
@@ -19,6 +19,6 @@ layout: default
   </div>
 
   <footer class="post-foot">
-    <a class="back-link" href="{{ '/blog/' | relative_url }}">{% include icon.html name="arrow" %} All posts</a>
+    <a href="{{ '/blog/' | relative_url }}">All writing</a>
   </footer>
 </article>

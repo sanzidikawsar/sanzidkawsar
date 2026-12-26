@@ -1,10 +1,14 @@
 ---
-title: "Rare Disease Diagnosis (ZebraMap / RDD)"
+title: "ZebraMap: rare disease diagnosis"
 category: academic
-level: PhD
+order: 1
 year: 2025
+years: "2025–2026"
 featured: true
-tags: [Rare disease, LLM, Knowledge graph]
 repo: https://github.com/sanzidikawsar/RDD
-excerpt: "PhD research at KAU: a multimodal rare-disease knowledge map with automated data aggregation and an LLM-enriched information-extraction pipeline for clinical decision support. Published in Diagnostics (MDPI)."
+excerpt: "A knowledge map of 1,727 rare diseases built from published case reports, with a pipeline that suggests and explains diagnoses."
+papers:
+  - "10.3390/s26113582"
+  - "10.3390/diagnostics16010107"
 ---
+<p>Knowledge about rare diseases is scattered across case reports. ZebraMap brings together disease definitions from Orphanet and 36,131 case report articles from PubMed, and uses language models to turn them into structured records. A second paper uses those records for diagnosis.</p>

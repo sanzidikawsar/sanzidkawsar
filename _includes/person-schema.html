@@ -1,0 +1,27 @@
+{%- comment -%} Describes the site owner to search engines. Facts come from _config.yml; keep in step with _pages/about.html. {%- endcomment -%}
+{%- assign home = '/' | absolute_url -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ page.url | absolute_url | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": {{ home | append: '#person' | jsonify }},
+    "name": {{ site.author.name | jsonify }},
+    "alternateName": {{ site.author.alternate_names | jsonify }},
+    "honorificPrefix": "Dr.",
+    "url": {{ home | jsonify }},
+    "image": {{ site.author.avatar | absolute_url | jsonify }},
+    "description": {{ site.description | strip | jsonify }},
+    "jobTitle": ["Chief Technology Officer", "AI Engineer"],
+    "worksFor": { "@type": "Organization", "name": "Masharah" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "King Abdulaziz University" },
+      { "@type": "CollegeOrUniversity", "name": "Daffodil International University" }
+    ],
+    "knowsAbout": ["Large language models", "Medical AI", "Rare disease diagnosis", "Natural language processing", "Bangla NLP", "Computer vision", "Agentic AI"],
+    "sameAs": {{ site.same_as | jsonify }}
+  }
+}
+</script>

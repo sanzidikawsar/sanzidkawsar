@@ -1,9 +1,10 @@
 # ── Site ────────────────────────────────────────────────────────────────
-title            : "Sanzid"
-tagline          : "AI researcher & engineer"
+title            : "Md. Sanzidul Islam"
+tagline          : "CTO, AI engineer & researcher"
 description       : >-
-  Dr. Md. Sanzidul Islam — AI researcher and engineer working on machine
-  learning, NLP and applied AI for healthcare and low-resource languages.
+  Md. Sanzidul Islam (Sanzid Kawsar) is a CTO, AI engineer and researcher
+  working on LLMs for healthcare and Bangla NLP. PhD in Computer Science,
+  King Abdulaziz University.
 url              : "https://sanzid.dev"
 baseurl          : ""
 repository       : "sanzidikawsar/sanzidkawsar"
@@ -15,32 +16,53 @@ timezone         : Asia/Riyadh
 author:
   name           : "Md. Sanzidul Islam"
   short_name     : "Sanzid"
-  title          : "PhD in Data Science, King Abdulaziz University"
+  title          : "CTO and AI engineer. Researcher in medical AI and Bangla NLP."
   avatar         : "/images/profile.png"
-  email          : "sanzid.me@gmail.com"
+  email          : "sanzidikawsar@gmail.com"
   location       : "Jeddah, Saudi Arabia · Dhaka, Bangladesh"
   bio            : >-
-    AI researcher and engineer. I build machine-learning and NLP systems —
+    CTO, AI engineer and researcher. I build machine-learning and NLP systems —
     from Bangla language & vision datasets to LLM-driven clinical decision
-    support — and lead applied AI engineering work.
+    support.
+  # Other names people search for. Used in the About page's structured data.
+  alternate_names:
+    - "Md Sanzidul Islam"
+    - "Sanzidul Islam"
+    - "Sanzid Kawsar"
+    - "Sanzid"
+    - "Kawsar"
+    - "sanzidikawsar"
 
-# Links render as icons in the footer / hero. Leave blank to hide.
+# X/Twitter handle for link previews
+twitter:
+  username       : sanzidikawsar
+
+# Profiles that belong to the same person (structured data only, not displayed)
+same_as:
+  - "https://scholar.google.com/citations?user=m0eRuEoAAAAJ"
+  - "https://orcid.org/0000-0002-9563-2419"
+  - "https://www.scopus.com/authid/detail.uri?authorId=57205019523"
+  - "https://www.linkedin.com/in/sanzidikawsar"
+  - "https://github.com/sanzidikawsar"
+  - "https://www.researchgate.net/profile/Md-Sanzidul-Islam"
+  - "https://faculty.daffodilvarsity.edu.bd/profile/cse/sanzidul.html"
+  - "https://huggingface.co/sanzidikawsar"
+  - "https://www.facebook.com/sanzidikawsar"
+  - "https://x.com/sanzidikawsar"
+  - "https://www.slideshare.net/SanzidKawsar1"
+  - "https://bsky.app/profile/sanzidikawsar.bsky.social"
+  - "https://mastodon.social/@sanzidikawsar"
+
+# Links shown in the footer.
 links:
-  - { label: "Email",          icon: "mail",     url: "mailto:sanzid.me@gmail.com" }
+  - { label: "Email",          icon: "mail",     url: "mailto:sanzidikawsar@gmail.com" }
   - { label: "GitHub",         icon: "github",   url: "https://github.com/sanzidikawsar" }
   - { label: "Google Scholar", icon: "scholar",  url: "https://scholar.google.com/citations?user=m0eRuEoAAAAJ&hl=en" }
   - { label: "ORCID",          icon: "orcid",    url: "https://orcid.org/0000-0002-9563-2419" }
   - { label: "Scopus",         icon: "scopus",   url: "https://www.scopus.com/authid/detail.uri?authorId=57205019523" }
   - { label: "LinkedIn",       icon: "linkedin", url: "https://www.linkedin.com/in/sanzidikawsar" }
-  - { label: "Bluesky",        icon: "bluesky",  url: "https://bsky.app/profile/sanzidikawsar.bsky.social" }
-  - { label: "Mastodon",       icon: "mastodon", url: "https://mastodon.social/@sanzidikawsar" }
 
-# Scholar metrics (shown on Publications page; update as they change)
-scholar:
-  citations : 840
-  h_index   : 14
-  i10_index : 16
-  profile   : "https://scholar.google.com/citations?user=m0eRuEoAAAAJ&hl=en"
+scholar_url: "https://scholar.google.com/citations?user=m0eRuEoAAAAJ&hl=en"
 
 # ── Build ───────────────────────────────────────────────────────────────
 collections:
@@ -52,9 +74,9 @@ defaults:
   - scope: { path: "", type: "posts" }
     values: { layout: "post" }
   - scope: { path: "", type: "works" }
-    values: { layout: "page" }
+    values: { layout: "work" }
   - scope: { path: "" }
-    values: { layout: "page" }
+    values: { layout: "page", image: "/images/profile.png" }
 
 markdown        : kramdown
 highlighter     : rouge
@@ -75,6 +97,7 @@ plugins:
   - jekyll-feed
   - jekyll-sitemap
   - jekyll-seo-tag
+  - jekyll-redirect-from
 
 exclude:
   - Gemfile

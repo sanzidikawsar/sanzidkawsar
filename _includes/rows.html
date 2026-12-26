@@ -1,0 +1,5 @@
+<ul class="rows">
+  {%- for item in include.items -%}
+  <li><div><a class="row-title" href="{{ item.url | relative_url }}">{{ item.title }}</a><p>{{ item.excerpt | strip_html }}</p></div><span class="when">{{ item.years | default: item.year }}</span></li>
+  {%- endfor -%}
+</ul>

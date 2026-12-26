@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<article class="page prose">
+  <h1>{{ page.title }}</h1>
+  <p class="lede">{{ page.excerpt | strip_html }}</p>
+  {{ content }}
+  {%- if page.repo or page.link -%}
+  <p>{% if page.repo %}<a href="{{ page.repo }}">Code and files on GitHub</a>{% endif %}{% if page.link %}{% if page.repo %} · {% endif %}<a href="{{ page.link }}">Read the series</a>{% endif %}</p>
+  {%- endif -%}
+  {%- if page.papers -%}
+  <h2>Papers</h2>
+  <ul class="pubs">
+    {%- for doi in page.papers -%}
+      {%- assign url = "https://doi.org/" | append: doi -%}
+      {%- assign pub = site.data.publications | where: "url", url | first -%}
+      {%- if pub -%}{% include pub.html pub=pub year=true %}{%- endif -%}
+    {%- endfor -%}
+  </ul>
+  {%- endif -%}
+  <p class="more"><a href="{{ '/works/' | relative_url }}">All research</a></p>
+</article>

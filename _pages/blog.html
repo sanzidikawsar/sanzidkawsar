@@ -1,22 +1,20 @@
 ---
 layout: page
 permalink: /blog/
-title: "Blog"
-subtitle: "Notes on research, AI, and occasional long-form writing — some in Bangla."
+title: "Writing"
+description: "Writing by Md. Sanzidul Islam, including a six-part Bangla series on how to do research."
 ---
-{%- assign posts_by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" -%}
-{%- for grp in posts_by_year -%}
-<section class="year-group">
-  <h2 class="year-label">{{ grp.name }}</h2>
-  <ul class="post-list">
-    {%- for post in grp.items -%}
-    <li class="post-item">
-      <a class="post-link" href="{{ post.url | relative_url }}">
-        <span class="post-title" {% if post.lang %}lang="{{ post.lang }}"{% endif %}>{{ post.title }}</span>
-        <time class="post-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
-      </a>
-    </li>
-    {%- endfor -%}
-  </ul>
-</section>
-{%- endfor -%}
+<h2>How to do research</h2>
+<p>A series in Bangla for students starting their first research project.</p>
+{%- assign posts = site.posts | sort: "date" -%}
+<ul class="rows">
+  {%- for post in posts -%}{%- if post.url contains "howtoresearch" -%}
+  <li><a class="row-title" lang="{{ post.lang }}" href="{{ post.url | relative_url }}">{{ post.title }}</a><span class="when">{{ post.date | date: "%Y" }}</span></li>
+  {%- endif -%}{%- endfor -%}
+</ul>
+<h2>Other writing</h2>
+<ul class="rows">
+  {%- for post in site.posts -%}{%- unless post.url contains "howtoresearch" -%}
+  <li><a class="row-title" lang="{{ post.lang }}" href="{{ post.url | relative_url }}">{{ post.title }}</a><span class="when">{{ post.date | date: "%Y" }}</span></li>
+  {%- endunless -%}{%- endfor -%}
+</ul>

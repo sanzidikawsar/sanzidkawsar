@@ -1,8 +1,8 @@
 ---
-title: "PhD Dissertation — Applied AI for Rare Disease Diagnosis"
+title: "PhD dissertation: AI for rare disease diagnosis"
 category: academic
-level: PhD
+order: 2
 year: 2026
-tags: [Data Science, Medical AI, NLP]
-excerpt: "Doctoral research in Data Science at King Abdulaziz University: machine-learning and LLM methods for rare-disease information extraction, knowledge representation and diagnostic support."
+excerpt: "Doctoral research in Computer Science at King Abdulaziz University on extracting, organising and using rare disease knowledge."
 ---
+<p>The published parts of this work are on the <a href="/works/rare-disease-diagnosis/">ZebraMap page</a>.</p>

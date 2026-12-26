@@ -1,8 +1,15 @@
 ---
-title: "Bengali NLP — Text Generation, Summarization & Fake-News Detection"
+title: "Bangla text: generation, summaries and fake news"
 category: academic
-level: Research
+order: 5
 year: 2021
-tags: [NLP, LSTM, Low-resource]
-excerpt: "A line of work on Bengali language technology: sequence-to-sequence sentence generation and abstractive summarization with RNN/LSTM, and multiclass fake-news detection (CLEF CheckThat!)."
+years: "2019–2021"
+featured: true
+excerpt: "Early neural models for writing and summarising Bangla text, and for detecting fake news."
+papers:
+  - "10.1016/j.procs.2019.05.026"
+  - "10.1007/978-981-15-2043-3_55"
+  - "10.1109/smart52563.2021.9676333"
+  - "10.1109/iciccs51141.2021.9432339"
 ---
+

@@ -1,0 +1,6 @@
+<li>
+  {%- if include.pub.url -%}<a class="row-title" href="{{ include.pub.url }}">{{ include.pub.title }}</a>
+  {%- else -%}<span class="row-title">{{ include.pub.title }}</span>{%- endif -%}
+  <p>{{ include.pub.authors }}</p>
+  <p>{{ include.pub.venue }}{% if include.year %}, {{ include.pub.year }}{% endif %}</p>
+</li>
